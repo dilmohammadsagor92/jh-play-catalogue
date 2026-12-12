@@ -1,1 +1,54 @@
-{"items":[{"category":"Movie","featured":true,"id":"big-buck-bunny","language":"English","posterUrl":"","premium":false,"synopsis":"Blender open movie (CC-BY). Sample item — nijer movie add kore eta delete kore dio.","title":"Big Buck Bunny","videoUrl":"https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4","year":2008},{"category":"Movie","featured":true,"id":"sintel","language":"English","posterUrl":"","premium":false,"synopsis":"Blender open movie (CC-BY). Sample item.","title":"Sintel","videoUrl":"https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4","year":2010},{"category":"Movie","featured":false,"id":"tears-of-steel","language":"English","posterUrl":"","premium":true,"synopsis":"Blender open movie (CC-BY). Sample item, Premium badge demo.","title":"Tears of Steel","videoUrl":"https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4","year":2012},{"category":"Anime","featured":false,"id":"elephants-dream","language":"English","posterUrl":"","premium":false,"synopsis":"First Blender open movie (CC-BY). Sample item.","title":"Elephants Dream","videoUrl":"https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4","year":2006},{"category":"Live TV","featured":true,"id":"live-tv-test","language":"English","posterUrl":"","premium":false,"synopsis":"Apple public HLS test stream. Nijer legal Live TV link bosao.","title":"Live TV Test Stream","videoUrl":"https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8","year":null}],"name":"JH Play Catalogue","version":1}
+{
+  "name": "JH Play Catalogue",
+  "version": 1,
+  "items": [
+    {
+      "id": "big-buck-bunny",
+      "title": "Big Buck Bunny",
+      "posterUrl": "",
+      "videoUrl": "https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4",
+      "category": "Movie",
+      "year": 2008,
+      "language": "English",
+      "premium": false,
+      "featured": true,
+      "synopsis": "Blender open movie (CC-BY), archive.org theke play hoy. Sample item \u2014 nijer movie add kore eta delete kore dio."
+    },
+    {
+      "id": "tears-of-steel",
+      "title": "Tears of Steel",
+      "posterUrl": "",
+      "videoUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+      "category": "Movie",
+      "year": 2012,
+      "language": "English",
+      "premium": true,
+      "featured": true,
+      "synopsis": "Blender open movie (CC-BY), HLS stream. Sample item, Premium badge demo."
+    },
+    {
+      "id": "big-buck-bunny-hls",
+      "title": "Big Buck Bunny (HLS)",
+      "posterUrl": "",
+      "videoUrl": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+      "category": "Anime",
+      "year": 2008,
+      "language": "English",
+      "premium": false,
+      "featured": false,
+      "synopsis": "Blender open movie (CC-BY), HLS version. Sample item."
+    },
+    {
+      "id": "live-tv-test",
+      "title": "Live TV Test Stream",
+      "posterUrl": "",
+      "videoUrl": "https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8",
+      "category": "Live TV",
+      "year": null,
+      "language": "English",
+      "premium": false,
+      "featured": true,
+      "synopsis": "Apple public HLS test stream. Nijer legal Live TV link bosao."
+    }
+  ]
+}
